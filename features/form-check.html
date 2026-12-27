@@ -55,6 +55,10 @@
         .section-text li::before { content: ''; position: absolute; left: 0; top: 13px; width: 8px; height: 8px; border-radius: 50%; background: var(--orange); }
 
         .section-image { background: var(--card); border: 1px solid var(--border); border-radius: 16px; aspect-ratio: 4/3; display: flex; align-items: center; justify-content: center; color: var(--muted); font-size: 13px; }
+        .section-image img { display: block; width: 100%; height: auto; }
+        .section-image.wide { aspect-ratio: auto; overflow: hidden; }
+        .section-image.phone { aspect-ratio: auto; padding: 32px; background: radial-gradient(circle at 50% 30%, rgba(255,107,0,0.14), transparent 65%), var(--card); }
+        .section-image.phone img { max-width: 270px; border-radius: 26px; border: 1px solid rgba(255,130,40,0.55); }
 
         .cta { padding: 80px 0; text-align: center; border-top: 1px solid var(--border); }
         .cta h2 { font-size: 32px; font-weight: 800; margin-bottom: 12px; text-transform: uppercase; }
@@ -97,7 +101,7 @@
                 <p>Claude analyses key frames from your video alongside joint angle data. It understands camera angle limitations - a side view gets high-confidence depth assessment, a front view focuses on stance and symmetry.</p>
                 <ul><li>Vision AI analyses extracted video frames</li><li>Camera-angle-aware confidence levels</li><li>Scores from 1-10 with detailed breakdown</li><li>Strengths, improvements, and coaching cues</li></ul>
             </div>
-            <div class="section-image">form-check-analysis.png</div>
+            <div class="section-image wide"><img src="/features/img/form-check-analysis.webp" alt="Form feedback (beta) by body position, with coaching cues" width="1280" height="960" loading="lazy"></div>
         </div>
     </div></div>
     <div class="section"><div class="wrap">
@@ -107,7 +111,7 @@
                 <p>Pre-configured analysis templates for every major lift across powerlifting, Olympic lifting, CrossFit, strongman, and gymnastics. Each template knows the key angles and phases to look for.</p>
                 <ul><li>Sport-specific movement templates</li><li>Key angles and fault detection per movement</li><li>Near-180 degree ambiguity handling</li><li>Customisable by coaches</li></ul>
             </div>
-            <div class="section-image">form-check-templates.png</div>
+            <div class="section-image wide"><img src="/features/img/form-check-templates.webp" alt="A back squat template with target knee angles and fault limits" width="1280" height="960" loading="lazy"></div>
         </div>
     </div></div>
 

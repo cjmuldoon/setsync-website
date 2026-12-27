@@ -55,6 +55,10 @@
         .section-text li::before { content: ''; position: absolute; left: 0; top: 13px; width: 8px; height: 8px; border-radius: 50%; background: var(--orange); }
 
         .section-image { background: var(--card); border: 1px solid var(--border); border-radius: 16px; aspect-ratio: 4/3; display: flex; align-items: center; justify-content: center; color: var(--muted); font-size: 13px; }
+        .section-image img { display: block; width: 100%; height: auto; }
+        .section-image.wide { aspect-ratio: auto; overflow: hidden; }
+        .section-image.phone { aspect-ratio: auto; padding: 32px; background: radial-gradient(circle at 50% 30%, rgba(255,107,0,0.14), transparent 65%), var(--card); }
+        .section-image.phone img { max-width: 270px; border-radius: 26px; border: 1px solid rgba(255,130,40,0.55); }
 
         .cta { padding: 80px 0; text-align: center; border-top: 1px solid var(--border); }
         .cta h2 { font-size: 32px; font-weight: 800; margin-bottom: 12px; text-transform: uppercase; }
@@ -97,7 +101,7 @@
                 <p>Coaches build structured training programs with weeks, sessions, and exercises. Set movement types, sets, reps, intensity, tempo, and rest times. Flag exercises that require video recording.</p>
                 <ul><li>Week > Session > Exercise hierarchy</li><li>Sets, reps, intensity, tempo, rest per exercise</li><li>Flag exercises for video recording</li><li>AI-assisted program generation (free, unlimited)</li></ul>
             </div>
-            <div class="section-image">programs-builder.png</div>
+            <div class="section-image wide"><img src="/features/img/programs-builder.webp" alt="Program builder showing sets, reps, intensity, tempo and rest for a squat day" width="1280" height="960" loading="lazy"></div>
         </div>
     </div></div>
     <div class="section"><div class="wrap">
@@ -107,7 +111,7 @@
                 <p>Assigned programs appear in the athlete's app with a dedicated Program tab. Log weight, reps, RPE per exercise. Attach recorded videos directly to program exercises. Session notes for overall feedback.</p>
                 <ul><li>Program tab on the home screen when assigned</li><li>Per-exercise logging: weight, reps, RPE, notes</li><li>Record or attach video per exercise</li><li>Coach sees completion and logged data</li></ul>
             </div>
-            <div class="section-image">programs-athlete.png</div>
+            <div class="section-image phone"><img src="/features/img/programs-athlete.webp" alt="The Program tab in the app with exercises being logged" width="640" height="1387" loading="lazy"></div>
         </div>
     </div></div>
 
