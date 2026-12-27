@@ -55,6 +55,10 @@
         .section-text li::before { content: ''; position: absolute; left: 0; top: 13px; width: 8px; height: 8px; border-radius: 50%; background: var(--orange); }
 
         .section-image { background: var(--card); border: 1px solid var(--border); border-radius: 16px; aspect-ratio: 4/3; display: flex; align-items: center; justify-content: center; color: var(--muted); font-size: 13px; }
+        .section-image img { display: block; width: 100%; height: auto; }
+        .section-image.wide { aspect-ratio: auto; overflow: hidden; }
+        .section-image.phone { aspect-ratio: auto; padding: 32px; background: radial-gradient(circle at 50% 30%, rgba(255,107,0,0.14), transparent 65%), var(--card); }
+        .section-image.phone img { max-width: 270px; border-radius: 26px; border: 1px solid rgba(255,130,40,0.55); }
 
         .cta { padding: 80px 0; text-align: center; border-top: 1px solid var(--border); }
         .cta h2 { font-size: 32px; font-weight: 800; margin-bottom: 12px; text-transform: uppercase; }
@@ -97,7 +101,7 @@
                 <p>Athletes submit lift videos from the app with the analysis attached: bar path, plate scale, and true bar speed per rep. Coaches review in the web portal with custom video controls - frame stepping, speed control, annotations directly on the video - plus a speed-coloured velocity strip that tracks the playhead. Rate the key attributes of every lift, comment with timestamps.</p>
                 <ul><li>Velocity strip with per-rep m/s chips on every calibrated submission</li><li>1-5 star attribute ratings that sync back to the athlete</li><li>Custom video player with frame stepping and on-video annotations</li><li>Timestamped comments linked to video positions</li></ul>
             </div>
-            <div class="section-image">portal-review.png</div>
+            <div class="section-image wide"><img src="/features/img/portal-review.webp" alt="Reviewing a ring muscle-up in the coach portal" width="1280" height="960" loading="lazy"></div>
         </div>
     </div></div>
     <div class="section"><div class="wrap">
@@ -107,7 +111,7 @@
                 <p>Generate AI analysis from video frames and angle data. You can edit every field. Per-rep analysis for multi-rep videos. Coaching goals tracked and evaluated automatically.</p>
                 <ul><li>AI generates starting-point analysis</li><li>Fully editable: score, summary, cues, details</li><li>Per-rep frame extraction and analysis</li><li>Coach goals evaluated against each submission</li></ul>
             </div>
-            <div class="section-image">portal-ai.png</div>
+            <div class="section-image wide"><img src="/features/img/portal-ai.webp" alt="AI Assistant (beta) analysis with a score, strengths and points to improve" width="1280" height="960" loading="lazy"></div>
         </div>
     </div></div>
     <div class="section"><div class="wrap">
@@ -117,7 +121,7 @@
                 <p>See all your athletes with pending reviews, current programs, bodyweight trends, and upcoming sessions. Onboarding forms, coaching goals, calendar booking, and reports - all in one place.</p>
                 <ul><li>Athlete dashboard with key metrics</li><li>Onboarding forms for new athletes</li><li>Calendar & booking for sessions</li><li>Reports with AI generation and full editing</li></ul>
             </div>
-            <div class="section-image">portal-dashboard.png</div>
+            <div class="section-image wide"><img src="/features/img/portal-dashboard.webp" alt="Coach dashboard with athletes, pending reviews and quick actions" width="1280" height="960" loading="lazy"></div>
         </div>
     </div></div>
 

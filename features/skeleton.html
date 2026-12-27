@@ -55,6 +55,10 @@
         .section-text li::before { content: ''; position: absolute; left: 0; top: 13px; width: 8px; height: 8px; border-radius: 50%; background: var(--orange); }
 
         .section-image { background: var(--card); border: 1px solid var(--border); border-radius: 16px; aspect-ratio: 4/3; display: flex; align-items: center; justify-content: center; color: var(--muted); font-size: 13px; }
+        .section-image img { display: block; width: 100%; height: auto; }
+        .section-image.wide { aspect-ratio: auto; overflow: hidden; }
+        .section-image.phone { aspect-ratio: auto; padding: 32px; background: radial-gradient(circle at 50% 30%, rgba(255,107,0,0.14), transparent 65%), var(--card); }
+        .section-image.phone img { max-width: 270px; border-radius: 26px; border: 1px solid rgba(255,130,40,0.55); }
 
         .cta { padding: 80px 0; text-align: center; border-top: 1px solid var(--border); }
         .cta h2 { font-size: 32px; font-weight: 800; margin-bottom: 12px; text-transform: uppercase; }
@@ -97,7 +101,7 @@
                 <p>On-device pose estimation (Apple Vision on iOS, Google ML Kit on Android) tracks 19 body joints through every phase of your lift. Nothing is uploaded. Knee, hip, elbow, and shoulder angles calculated automatically.</p>
                 <ul><li>19-joint body pose tracking</li><li>Automatic knee, hip, elbow, shoulder angle measurement</li><li>Frame-by-frame angle data</li><li>Runs locally on your iPhone - no internet needed</li></ul>
             </div>
-            <div class="section-image">skeleton-overlay.png</div>
+            <div class="section-image phone"><img src="/features/img/skeleton-overlay.webp" alt="Skeleton overlay (beta) and bar path on a clean" width="640" height="1298" loading="lazy"></div>
         </div>
     </div></div>
     <div class="section"><div class="wrap">
@@ -107,7 +111,7 @@
                 <p>Watch your skeleton overlay in real-time during playback. Colour-coded joints show confidence levels. Angles display as badges at each joint, updating every frame.</p>
                 <ul><li>Real-time skeleton overlay during playback</li><li>Angle badges at joints</li><li>Works in comparison and Forge editor</li><li>Export with skeleton overlays baked in</li></ul>
             </div>
-            <div class="section-image">skeleton-angles.png</div>
+            <div class="section-image phone"><img src="/features/img/skeleton-angles.webp" alt="Skeleton overlay (beta) in a two-lift comparison" width="640" height="1298" loading="lazy"></div>
         </div>
     </div></div>
 

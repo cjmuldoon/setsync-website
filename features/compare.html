@@ -55,6 +55,10 @@
         .section-text li::before { content: ''; position: absolute; left: 0; top: 13px; width: 8px; height: 8px; border-radius: 50%; background: var(--orange); }
 
         .section-image { background: var(--card); border: 1px solid var(--border); border-radius: 16px; aspect-ratio: 4/3; display: flex; align-items: center; justify-content: center; color: var(--muted); font-size: 13px; }
+        .section-image img { display: block; width: 100%; height: auto; }
+        .section-image.wide { aspect-ratio: auto; overflow: hidden; }
+        .section-image.phone { aspect-ratio: auto; padding: 32px; background: radial-gradient(circle at 50% 30%, rgba(255,107,0,0.14), transparent 65%), var(--card); }
+        .section-image.phone img { max-width: 270px; border-radius: 26px; border: 1px solid rgba(255,130,40,0.55); }
 
         .cta { padding: 80px 0; text-align: center; border-top: 1px solid var(--border); }
         .cta h2 { font-size: 32px; font-weight: 800; margin-bottom: 12px; text-transform: uppercase; }
@@ -97,7 +101,7 @@
                 <p>Compare up to 4 lifts simultaneously. Side-by-side shows videos in sync. Overlay blends them with an opacity slider. Ghost outline shows skeleton silhouettes from one lift over another.</p>
                 <ul><li>Side-by-side: 2-4 synced players</li><li>Overlay: blended with opacity control</li><li>Ghost outline: skeleton or bar path overlay</li><li>Anchor sync points for different-length videos</li></ul>
             </div>
-            <div class="section-image">compare-side-by-side.png</div>
+            <div class="section-image phone"><img src="/features/img/compare-side-by-side.webp" alt="Two camera angles of the same clean playing in sync" width="640" height="1344" loading="lazy"></div>
         </div>
     </div></div>
     <div class="section"><div class="wrap">
@@ -107,7 +111,7 @@
                 <p>Set sync anchor points so a 3-second squat lines up with a 4-second squat at the right phase. Save comparison pairs to revisit. Recent comparisons appear at the top for quick access.</p>
                 <ul><li>Anchor-based sync across different durations</li><li>Save and revisit comparison pairs</li><li>Recent comparisons for quick access</li><li>Filter by movement type when selecting</li></ul>
             </div>
-            <div class="section-image">compare-sync.png</div>
+            <div class="section-image phone"><img src="/features/img/compare-sync.webp" alt="Two cleans lined up with a sync anchor option" width="640" height="1298" loading="lazy"></div>
         </div>
     </div></div>
 

@@ -55,6 +55,10 @@
         .section-text li::before { content: ''; position: absolute; left: 0; top: 13px; width: 8px; height: 8px; border-radius: 50%; background: var(--orange); }
 
         .section-image { background: var(--card); border: 1px solid var(--border); border-radius: 16px; aspect-ratio: 4/3; display: flex; align-items: center; justify-content: center; color: var(--muted); font-size: 13px; }
+        .section-image img { display: block; width: 100%; height: auto; }
+        .section-image.wide { aspect-ratio: auto; overflow: hidden; }
+        .section-image.phone { aspect-ratio: auto; padding: 32px; background: radial-gradient(circle at 50% 30%, rgba(255,107,0,0.14), transparent 65%), var(--card); }
+        .section-image.phone img { max-width: 270px; border-radius: 26px; border: 1px solid rgba(255,130,40,0.55); }
 
         .cta { padding: 80px 0; text-align: center; border-top: 1px solid var(--border); }
         .cta h2 { font-size: 32px; font-weight: 800; margin-bottom: 12px; text-transform: uppercase; }
@@ -97,7 +101,7 @@
                 <p>Tap the barbell plate in the first frame and Vision tracks it through every subsequent frame. The center of the tracked region becomes the bar position - rendered as a gradient path from start (blue) to finish (red).</p>
                 <ul><li>Tap to initiate - Vision tracks automatically</li><li>Gradient path: blue (start) to red (finish)</li><li>Horizontal drift calculated as percentage</li><li>Compare bar paths between attempts</li></ul>
             </div>
-            <div class="section-image">bar-path-tracking.png</div>
+            <div class="section-image phone"><img src="/features/img/bar-path-tracking.webp" alt="A clean with the tracked bar path and bar speed graph" width="640" height="1391" loading="lazy"></div>
         </div>
     </div></div>
     <div class="section"><div class="wrap">
@@ -107,7 +111,7 @@
                 <p>Overlay bar paths from different sessions or athletes. See if your bar path is getting more efficient over time, or identify why one attempt felt heavier than another.</p>
                 <ul><li>Overlay multiple bar paths</li><li>Session-to-session comparison</li><li>Identify drift and inefficiency</li><li>Works with comparison view</li></ul>
             </div>
-            <div class="section-image">bar-path-compare.png</div>
+            <div class="section-image phone"><img src="/features/img/bar-path-compare.webp" alt="Four cleans side by side, each with its bar path and speed" width="640" height="1387" loading="lazy"></div>
         </div>
     </div></div>
 
